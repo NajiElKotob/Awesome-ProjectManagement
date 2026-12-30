@@ -10,6 +10,7 @@
   * [Project Online](https://docs.microsoft.com/projectonline/project-online) - Find resources for managing Project Online in your Office 365 environment.
 * [What's new in Project 2019](https://support.office.com/en-us/article/what-s-new-in-project-2019-6be41c8a-c4b2-409a-9ef7-d250377ad3b7)
 * [What’s new in Project 2016](https://www.microsoft.com/en-us/microsoft-365/blog/2015/09/30/whats-new-in-project-2016/) - Project team
+* [Open an .mpp file without Microsoft Project](https://mppview.com/open-mpp-file-without-project) - How to read an .mpp schedule (Gantt, tasks, critical path) in a browser on Mac, Windows or Chromebook.
 
 
 -----
